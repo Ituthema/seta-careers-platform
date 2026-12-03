@@ -1,0 +1,23 @@
+{
+  "title": "LABORATORY ASSISTANT STIPEND : R8 174.75 per month, according to qualifications of each intern. The higher the qualific…",
+  "category": "internship",
+  "source_name": "South African Government — Government Jobs This Week",
+  "source_url": "https://www.gov.za/sites/default/files/PUBLIC%20SERVICE%20VACANCY%20CIRCULAR%20%2043%20OF%202026%5B84%5D.pdf",
+  "verified": false,
+  "featured": false,
+  "_lead": {
+    "candidate_id": "538706bc85bad83a7b1e",
+    "source_id": "govza-government-jobs-week",
+    "evidence": {
+      "kind": "psvc_post",
+      "value": "Circular 43 of 2026, post 43/303, ref LDOE",
+      "issued_date": "2026-11-27",
+      "salary": null,
+      "application_email": null
+    },
+    "discovered_at": "2026-12-03T05:58:25.471Z",
+    "origin": "official_crawl",
+    "note": "Crawler lead. Open the official page, confirm the details, then fill in what the advert states. Leave the rest out; add:listing records it as unknown."
+  },
+  "closing_date": "2026-12-15"
+}
