@@ -1,0 +1,24 @@
+{
+  "title": "Discretionary Grant Funding Window: Learnerships for Unemployed Youth - BANKSETA",
+  "category": "learnership",
+  "source_name": "BANKSETA",
+  "source_url": "https://bankseta.org.za/funding-window-1/discretionary-grant-funding-window-learnerships-for-unemployed-youth/",
+  "verified": false,
+  "featured": false,
+  "_lead": {
+    "candidate_id": "bf12cb377ce731a511b3",
+    "source_id": "bankseta",
+    "evidence": {
+      "kind": "page_text",
+      "value": "Discretionary Grant Funding Window: Learnerships for Unemployed Youth - BANKSETA",
+      "closing_dates": [
+        "2026-12-08",
+        "2027-02-01"
+      ]
+    },
+    "discovered_at": "2026-12-09T19:46:07.043Z",
+    "origin": "official_crawl",
+    "note": "Crawler lead. Open the official page, confirm the details, then fill in what the advert states. Leave the rest out; add:listing records it as unknown."
+  },
+  "closing_date": "2027-02-01"
+}
