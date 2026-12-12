@@ -758,8 +758,8 @@
     "source_url": "https://bursaries.ekurhuleni.gov.za/",
     "verified": true,
     "featured": false,
-    "expired": false,
-    "publication_status": "open",
+    "expired": true,
+    "publication_status": "expired",
     "description": "The City of Ekurhuleni funds talented local youth studying full-time towards an undergraduate qualification in Built Environment (civil, electrical, property, construction, geomatics/GIS), Environmental Health Sciences, Finance (BCom Accounting & Finance, logistics and supply chain), ICT (BICT IoT, BSc Computer Science, BSc IT) or TVET technical, artisan and apprenticeship qualifications. Applications are online: register on the portal, activate your account by email, complete the form and keep your reference number. Late applications are not accepted. Checked against the official application portal on 9 November 2026.",
     "eligibility": [
       "South African citizen",
@@ -802,8 +802,8 @@
     "source_url": "https://www.peermont.com/peermont-community-benefit-trust-opens-bursary-applications-for-2027/",
     "verified": false,
     "featured": false,
-    "expired": false,
-    "publication_status": "open",
+    "expired": true,
+    "publication_status": "expired",
     "description": "The Peermont Community Benefit Trust has opened applications for its 2027 bursaries (the announcement names a General bursary and a Hospitality Management bursary) for young people who permanently live in the City of Ekurhuleni and plan to study full-time at undergraduate level. Peermont's press-room listing gives a closing date of 30 November 2026. Peermont's earlier (2026) announcement said the bursaries cover accommodation, tuition and registration fees and prescribed books, and that medicine is not funded; read the 2027 announcement for the current terms and the application forms before applying.",
     "eligibility": [
       "Permanently resident in the Ekurhuleni Metropolitan area",
