@@ -1,0 +1,23 @@
+{
+  "title": "BURSARIES FOR PERSONS WITH DISABILITIES",
+  "category": "bursary",
+  "source_name": "HWSETA",
+  "source_url": "https://www.hwseta.org.za/",
+  "verified": false,
+  "featured": false,
+  "_lead": {
+    "candidate_id": "7189303b43eb7a42e3ac",
+    "source_id": "hwseta",
+    "evidence": {
+      "kind": "page_text",
+      "value": "BURSARIES FOR PERSONS WITH DISABILITIES",
+      "closing_dates": [
+        "2027-02-10"
+      ]
+    },
+    "discovered_at": "2026-12-23T12:56:28.817Z",
+    "origin": "official_crawl",
+    "note": "Crawler lead. Open the official page, confirm the details, then fill in what the advert states. Leave the rest out; add:listing records it as unknown."
+  },
+  "closing_date": "2027-02-10"
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Bursaries for Persons with Disabilities Closing date: 10 February 2027 APPLY",
+  "category": "bursary",
+  "source_name": "HWSETA Expressions of Interest",
+  "source_url": "https://www.hwseta.org.za/category/expression-of-interest/",
+  "verified": false,
+  "featured": false,
+  "_lead": {
+    "candidate_id": "a6c21194b901bb29bed6",
+    "source_id": "hwseta-expression-of-interest",
+    "evidence": {
+      "kind": "page_text",
+      "value": "Bursaries for Persons with Disabilities Closing date: 10 February 2027 APPLY",
+      "closing_dates": [
+        "2026-12-18",
+        "2027-02-10"
+      ]
+    },
+    "discovered_at": "2026-12-23T12:56:28.817Z",
+    "origin": "official_crawl",
+    "note": "Crawler lead. Open the official page, confirm the details, then fill in what the advert states. Leave the rest out; add:listing records it as unknown."
+  },
+  "closing_date": "2027-02-10"
+}
